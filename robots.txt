@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://7lbsaa1.github.io/sora-rasmia-7lbsaa/sitemap.xml
+Sitemap: https://sora-rasmia-7lbsaa.vercel.app/sitemap.xml
