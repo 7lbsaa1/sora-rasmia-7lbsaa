@@ -69,3 +69,4 @@ select{padding:9px;border-radius:10px;border:1px solid var(--line);background:va
 .seo p,.seo li{color:var(--muted);font-size:16px}
 .seo ul,.seo ol{padding-inline-start:22px;margin:.3em 0}
 .seo-note{margin-top:1.2em;padding:12px 16px;border-radius:14px;background:var(--soft);border:1px solid var(--line)}
+.seo ul{list-style:disc}.seo ol{list-style:decimal}.seo li{margin:.15em 0}
